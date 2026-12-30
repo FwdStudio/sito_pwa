@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fwd Soccer Assistant | App per allenatori di calcio giovanile</title>
+<meta name="description" content="Rosa, presenze, calendario, carico, formazioni e stagioni di allenamento pronte: l’app per allenatori di calcio giovanile, direttamente sul telefono.">
+<meta property="og:title" content="Fwd Soccer Assistant">
+<meta property="og:description" content="L’assistente del mister, sul telefono.">
+<meta property="og:image" content="sfondo.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--notte:#0B2340;--gesso:#F7F6F0;--inchiostro:#14231B;--arancio:#FF8A1F;--campo:#1F5C3A;--linea:#D5D8CD}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--gesso);color:var(--inchiostro);font:17px/1.55 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.02}
+h1{font-size:clamp(44px,13vw,88px)}
+h2{font-size:clamp(32px,8vw,48px);margin-bottom:18px}
+h3{font-size:26px}
+.hero{min-height:92svh;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(180deg,rgba(11,35,64,.15) 30%,rgba(8,22,12,.94) 88%),url(sfondo.jpg) center 40%/cover var(--notte)}
+.in{width:100%;max-width:760px;margin:0 auto;padding:0 20px}
+.hero .in{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+.hero p{font-size:19px;margin:14px 0 22px;max-width:30em}
+.btn{display:inline-block;padding:14px 22px;border-radius:8px;font-weight:600;text-decoration:none;margin:0 8px 10px 0;border:2px solid var(--arancio);color:inherit}
+.btn.p{background:var(--arancio);color:var(--inchiostro)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--arancio);outline-offset:3px}
+section{padding:56px 0}
+dl div{border-top:2px solid var(--linea);padding:16px 0}
+dt{font:700 24px "Barlow Condensed",sans-serif;color:var(--campo)}
+.stag{background:var(--notte);color:#fff}
+.riga{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid #ffffff40;padding:16px 0}
+.riga b{font:700 28px "Barlow Condensed",sans-serif;white-space:nowrap}
+.stag .btn{margin-top:18px}
+details{border-top:2px solid var(--linea);padding:14px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin-top:8px}
+footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom));font-size:15px;border-top:2px solid var(--linea)}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<h1>Fwd Soccer Assistant</h1>
+<p>Rosa, allenamenti e partite del tuo gruppo sul telefono. Pensata da un allenatore, per chi allena il calcio giovanile.</p>
+<a class="btn p" href="LINK-APP">Prova l’app gratis</a><a class="btn" href="#stagioni">Vedi le stagioni</a>
+</div></header>
+<main>
+<section><div class="in">
+<h2>Cosa fa per te</h2>
+<dl>
+<div><dt>La squadra</dt><dd>Schede dei giocatori, presenze, minutaggio e grafico delle valutazioni.</dd></div>
+<div><dt>La settimana</dt><dd>Piano delle sedute, calendario, sedute da spostare o annullare, carico con RPE.</dd></div>
+<div><dt>La partita</dt><dd>Convocazione su WhatsApp, risultato, proposta di formazione e lavagna tattica.</dd></div>
+<div><dt>La crescita</dt><dd>Test atletici, esercizi tuoi e valutazioni ruolo per ruolo.</dd></div>
+</dl>
+</div></section>
+<section class="stag" id="stagioni"><div class="in">
+<h2>Stagioni di allenamento pronte</h2>
+<p>35 settimane con sedute, esercizi, carico atteso e settimane di scarico. Scarichi il file e lo carichi nell’app.</p>
+<div class="riga"><h3>Under 14 e 15</h3><b>14,90 €</b></div>
+<div class="riga"><h3>Allievi Under 16 e 17</h3><b>14,90 €</b></div>
+<div class="riga"><h3>Juniores Under 18 e 19</h3><b>14,90 €</b></div>
+<div class="riga"><h3>Tutte e tre</h3><b>29,90 €</b></div>
+<a class="btn p" href="LINK-NEGOZIO">Acquista una stagione</a>
+</div></section>
+<section><div class="in">
+<h2>Domande frequenti</h2>
+<details><summary>Devo scaricarla da uno store?</summary><p>No. Si apre dal browser e si può aggiungere alla schermata Home del telefono.</p></details>
+<details><summary>Dove finiscono i dati della squadra?</summary><p>Restano sul tuo telefono. Esporta ogni tanto il backup: se cancelli l’app puoi perderli.</p></details>
+<details><summary>Come carico una stagione acquistata?</summary><p>Salvi il file sul telefono e lo importi dalla scheda Stagioni.</p></details>
+</div></section>
+</main>
+<footer><div class="in">Fwd Studio, di Carlo Della Corna</div></footer>
+</body>
+</html>
